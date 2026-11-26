@@ -1,4 +1,4 @@
-const CACHE = 'ville-infinie-v2';
+const CACHE = 'ville-infinie-v3';
 const FILES = ['./', './index.html', './city.js', './manifest.json', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
